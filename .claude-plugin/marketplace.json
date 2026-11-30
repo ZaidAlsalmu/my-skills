@@ -1,0 +1,69 @@
+{
+  "name": "zaid-skills",
+  "owner": {
+    "name": "ZaidAlsalmu"
+  },
+  "plugins": [
+    {
+      "name": "web-design-taste",
+      "source": "./plugins/web-design-taste",
+      "description": "Taste Skill (design-taste-frontend) by Leonxlnx: stops the generic AI website look."
+    },
+    {
+      "name": "art-and-skill-tools",
+      "source": "./plugins/art-and-skill-tools",
+      "description": "Anthropic's algorithmic-art (p5.js generative art) and skill-creator skills."
+    },
+    {
+      "name": "mengto-3d",
+      "source": "./plugins/mengto-3d",
+      "description": "Meng To skills - Three.js 3D scenes: water, materials, models, lighting, realism."
+    },
+    {
+      "name": "mengto-codex",
+      "source": "./plugins/mengto-codex",
+      "description": "Meng To skills - Agent workflows: video to prompt, page capture, animation tuning, publishing."
+    },
+    {
+      "name": "mengto-game-combat",
+      "source": "./plugins/mengto-game-combat",
+      "description": "Meng To skills - Game combat animation and skill VFX (fire, ice, lightning, water)."
+    },
+    {
+      "name": "mengto-game-development",
+      "source": "./plugins/mengto-game-development",
+      "description": "Meng To skills - Playable Three.js games and game systems."
+    },
+    {
+      "name": "mengto-illustration",
+      "source": "./plugins/mengto-illustration",
+      "description": "Meng To skills - 14 hand-written SVG illustration styles."
+    },
+    {
+      "name": "mengto-media",
+      "source": "./plugins/mengto-media",
+      "description": "Meng To skills - Motion design and HTML video reels."
+    },
+    {
+      "name": "mengto-ui",
+      "source": "./plugins/mengto-ui",
+      "description": "Meng To skills - UI controls, liquid glass, and checks against generic AI design."
+    },
+    {
+      "name": "mengto-video-editing",
+      "source": "./plugins/mengto-video-editing",
+      "description": "Meng To skills - Short videos, TikTok posts, making-of films."
+    },
+    {
+      "name": "mengto-web-design",
+      "source": "./plugins/mengto-web-design",
+      "description": "Meng To skills - Landing pages, WebGL effects, GSAP scroll and hover animations."
+    },
+    {
+      "name": "mengto-workflow",
+      "source": "./plugins/mengto-workflow",
+      "description": "Meng To skills - General agent workflows."
+    }
+  ],
+  "description": "Design skills for Claude Code: Taste Skill, algorithmic art, skill creator, and Meng To's skill pack."
+}

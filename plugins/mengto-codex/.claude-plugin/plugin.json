@@ -1,0 +1,8 @@
+{
+  "name": "mengto-codex",
+  "description": "Meng To skills - Agent workflows: video to prompt, page capture, animation tuning, publishing.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Meng To"
+  }
+}

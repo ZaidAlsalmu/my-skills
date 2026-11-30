@@ -1,0 +1,8 @@
+{
+  "name": "art-and-skill-tools",
+  "description": "Anthropic's algorithmic-art (p5.js generative art) and skill-creator skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic"
+  }
+}
