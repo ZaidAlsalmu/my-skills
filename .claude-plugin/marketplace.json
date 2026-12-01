@@ -10,6 +10,11 @@
       "description": "Taste Skill (design-taste-frontend) by Leonxlnx: stops the generic AI website look."
     },
     {
+      "name": "apple-design-web",
+      "source": "./plugins/apple-design-web",
+      "description": "Emil Kowalski's apple-design skill: Apple-style fluid motion, gestures, springs, materials and typography for the web."
+    },
+    {
       "name": "art-and-skill-tools",
       "source": "./plugins/art-and-skill-tools",
       "description": "Anthropic's algorithmic-art (p5.js generative art) and skill-creator skills."
